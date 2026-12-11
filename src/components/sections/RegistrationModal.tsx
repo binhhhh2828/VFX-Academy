@@ -191,14 +191,14 @@ export function RegistrationModal({
       aria-labelledby={titleId}
       onClose={handleClose}
       {...({ closedby: "any" } as Record<string, string>)}
-      className="m-auto max-h-[92dvh] w-[calc(100%-1.25rem)] max-w-lg overflow-y-auto rounded-2xl border border-slate-200 bg-white p-0 text-slate-900 shadow-2xl sm:rounded-3xl"
+      className="m-auto max-h-[92dvh] w-[calc(100%-1.25rem)] max-w-lg overflow-y-auto rounded-2xl border border-white/10 bg-[#0B1938] p-0 text-slate-100 shadow-2xl sm:rounded-3xl"
     >
       <div className="relative p-4 sm:p-7">
         <button
           type="button"
           onClick={resetAndClose}
           aria-label="Đóng hộp thoại đăng ký"
-          className="absolute right-5 top-5 inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900"
+          className="absolute right-5 top-5 inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-white/10 bg-[#0B1938] text-slate-500 transition-colors hover:bg-[#10213A] hover:text-slate-100"
         >
           <X className="h-5 w-5" />
         </button>
@@ -210,14 +210,14 @@ export function RegistrationModal({
             </div>
             <h1
               id={titleId}
-              className="mt-4 font-display text-2xl font-extrabold text-slate-900"
+              className="mt-4 font-display text-2xl font-extrabold text-slate-100"
             >
               Đã nhận thông tin tư vấn!
             </h1>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              Cảm ơn <strong className="text-slate-900">{submittedData.fullName}</strong>.
-              Đội ngũ <strong className="text-[#0057FF]">VFX ACADEMY</strong> đã ghi nhận nhu cầu{" "}
-              <strong className="text-slate-900">{submittedData.courseLabel}</strong> và sẽ liên hệ
+            <p className="mt-2 text-sm leading-relaxed text-slate-300">
+              Cảm ơn <strong className="text-slate-100">{submittedData.fullName}</strong>.
+              Đội ngũ <strong className="text-[#22D3EE]">VFX ACADEMY</strong> đã ghi nhận nhu cầu{" "}
+              <strong className="text-slate-100">{submittedData.courseLabel}</strong> và sẽ liên hệ
               trong thời gian sớm nhất.
             </p>
             <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
@@ -232,7 +232,7 @@ export function RegistrationModal({
               <button
                 type="button"
                 onClick={resetAndClose}
-                className="inline-flex min-h-12 cursor-pointer items-center justify-center whitespace-nowrap rounded-full border border-slate-200 px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+                className="inline-flex min-h-12 cursor-pointer items-center justify-center whitespace-nowrap rounded-full border border-white/10 px-5 py-3 text-sm font-semibold text-slate-200 hover:bg-[#0A1729]"
               >
                 Xem tiếp khóa học
               </button>
@@ -240,18 +240,18 @@ export function RegistrationModal({
           </div>
         ) : (
           <>
-            <span className="inline-flex max-w-[calc(100%-3rem)] items-center rounded-full bg-[#0057FF]/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0057FF] sm:text-xs">
+            <span className="inline-flex max-w-[calc(100%-3rem)] items-center rounded-full bg-[#22D3EE]/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#22D3EE] sm:text-xs">
               VFX ACADEMY · Tư vấn 1–1
             </span>
             <h1
               id={titleId}
-              className="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900"
+              className="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-100"
             >
               Đăng ký tư vấn khóa học
             </h1>
-            <p className="mt-1.5 text-sm text-slate-600">
+            <p className="mt-1.5 text-sm text-slate-300">
               Để lại thông tin để nhận lịch khai giảng mới nhất tại{" "}
-              <strong className="text-slate-800">{CONTACT_INFO.address}</strong>.
+              <strong className="text-slate-200">{CONTACT_INFO.address}</strong>.
             </p>
 
             <form onSubmit={handleSubmit} method="POST" action="/api/register" noValidate className="mt-4 space-y-3.5">
@@ -272,7 +272,7 @@ export function RegistrationModal({
               <div>
                 <label
                   htmlFor="reg-fullname"
-                  className="mb-1.5 block text-sm font-semibold text-slate-800"
+                  className="mb-1.5 block text-sm font-semibold text-slate-200"
                 >
                   Họ và tên <span className="text-rose-600" aria-hidden="true">*</span>
                 </label>
@@ -307,7 +307,7 @@ export function RegistrationModal({
                     }
                   }}
                   placeholder="Nguyễn Văn A"
-                  className="min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 text-base text-slate-900 placeholder:text-slate-400 focus:border-[#0057FF] focus:outline-none focus:ring-2 focus:ring-[#0057FF]/20"
+                  className="min-h-12 w-full rounded-xl border border-white/20 bg-[#0B1938] px-4 text-base text-slate-100 placeholder:text-slate-400 focus:border-[#22D3EE] focus:outline-none focus:ring-2 focus:ring-[#22D3EE]/20"
                 />
                 {errors.fullName && (
                   <p id={nameErrId} role="alert" className="mt-1 text-xs font-medium text-rose-600">
@@ -319,7 +319,7 @@ export function RegistrationModal({
               <div>
                 <label
                   htmlFor="reg-phone"
-                  className="mb-1.5 block text-sm font-semibold text-slate-800"
+                  className="mb-1.5 block text-sm font-semibold text-slate-200"
                 >
                   Số điện thoại / Zalo <span className="text-rose-600" aria-hidden="true">*</span>
                 </label>
@@ -354,7 +354,7 @@ export function RegistrationModal({
                     }
                   }}
                   placeholder="0975 388 886"
-                  className="min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 text-base text-slate-900 placeholder:text-slate-400 focus:border-[#0057FF] focus:outline-none focus:ring-2 focus:ring-[#0057FF]/20"
+                  className="min-h-12 w-full rounded-xl border border-white/20 bg-[#0B1938] px-4 text-base text-slate-100 placeholder:text-slate-400 focus:border-[#22D3EE] focus:outline-none focus:ring-2 focus:ring-[#22D3EE]/20"
                 />
                 {errors.phone && (
                   <p id={phoneErrId} role="alert" className="mt-1 text-xs font-medium text-rose-600">
@@ -366,7 +366,7 @@ export function RegistrationModal({
               <div>
                 <label
                   htmlFor="reg-course"
-                  className="mb-1.5 block text-sm font-semibold text-slate-800"
+                  className="mb-1.5 block text-sm font-semibold text-slate-200"
                 >
                   Khóa học quan tâm
                 </label>
@@ -375,7 +375,7 @@ export function RegistrationModal({
                   name="course"
                   value={course}
                   onChange={(e) => setCourse(e.target.value as SelectedCourseOption)}
-                  className="min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 text-base text-slate-900 focus:border-[#0057FF] focus:outline-none focus:ring-2 focus:ring-[#0057FF]/20"
+                  className="min-h-12 w-full rounded-xl border border-white/20 bg-[#0B1938] px-4 text-base text-slate-100 focus:border-[#22D3EE] focus:outline-none focus:ring-2 focus:ring-[#22D3EE]/20"
                 >
                   <option value="trial">Đăng ký 1 buổi Học thử & Trải nghiệm thiết bị (Miễn phí)</option>
                   <option value="basic">Khóa 01 – Cơ bản (6.000.000đ · 8 buổi)</option>
@@ -386,7 +386,7 @@ export function RegistrationModal({
               </div>
 
               <fieldset>
-                <legend className="mb-1.5 block text-sm font-semibold text-slate-800">
+                <legend className="mb-1.5 block text-sm font-semibold text-slate-200">
                   Ca học dự kiến (Thứ 2 – Thứ 5)
                 </legend>
                 <div className="grid grid-cols-3 gap-1.5 sm:gap-2">
@@ -399,8 +399,8 @@ export function RegistrationModal({
                       key={opt.value}
                       className={`flex min-h-11 cursor-pointer items-center justify-center gap-1.5 rounded-xl border px-2 text-xs font-semibold transition-colors sm:gap-2 sm:px-3 sm:text-sm ${
                         shift === opt.value
-                          ? "border-[#0057FF] bg-[#0057FF]/8 text-[#0057FF]"
-                          : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
+                          ? "border-[#22D3EE] bg-[#22D3EE]/8 text-[#22D3EE]"
+                          : "border-white/10 bg-[#0A1729] text-slate-200 hover:bg-[#10213A]"
                       }`}
                     >
                       <input
@@ -411,7 +411,7 @@ export function RegistrationModal({
                         onChange={() =>
                           setShift(opt.value as "sang" | "chieu" | "linh-hoat")
                         }
-                        className="accent-[#0057FF]"
+                        className="accent-[#22D3EE]"
                       />
                       <span>{opt.label}</span>
                     </label>
@@ -422,7 +422,7 @@ export function RegistrationModal({
               <div>
                 <label
                   htmlFor="reg-note"
-                  className="mb-1.5 block text-sm font-semibold text-slate-800"
+                  className="mb-1.5 block text-sm font-semibold text-slate-200"
                 >
                   Mục tiêu của bạn <span className="font-normal text-slate-400">(không bắt buộc)</span>
                 </label>
@@ -433,7 +433,7 @@ export function RegistrationModal({
                   value={note}
                   onChange={(e) => setNote(e.target.value)}
                   placeholder="VD: Muốn tự quay dựng bán hàng / muốn theo nghề Media đi làm..."
-                  className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-[#0057FF] focus:outline-none focus:ring-2 focus:ring-[#0057FF]/20"
+                  className="w-full rounded-xl border border-white/20 bg-[#0B1938] px-4 py-3 text-base text-slate-100 placeholder:text-slate-400 focus:border-[#22D3EE] focus:outline-none focus:ring-2 focus:ring-[#22D3EE]/20"
                 />
               </div>
 
@@ -453,10 +453,10 @@ export function RegistrationModal({
               </button>
 
               <p className="flex items-center justify-center gap-1.5 text-xs text-slate-500">
-                <Phone className="h-3.5 w-3.5 text-[#0057FF]" aria-hidden="true" />
+                <Phone className="h-3.5 w-3.5 text-[#22D3EE]" aria-hidden="true" />
                 <span>
                   Hoặc gọi ngay Hotline:{" "}
-                  <a href={CONTACT_INFO.hotlineHref} className="font-num font-bold text-slate-800 hover:text-[#0057FF]">
+                  <a href={CONTACT_INFO.hotlineHref} className="font-num font-bold text-slate-200 hover:text-[#22D3EE]">
                     {CONTACT_INFO.hotlineDisplay}
                   </a>
                 </span>

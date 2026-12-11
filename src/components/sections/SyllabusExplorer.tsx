@@ -26,7 +26,7 @@ export function SyllabusExplorer({
     COURSES.find((c) => c.id === activeCourseId) ?? COURSES[0];
 
   return (
-    <section id="giao-trinh" className="bg-white py-14 sm:py-20 lg:py-24">
+    <section id="giao-trinh" className="bg-[#0B1938] py-14 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <SectionHeading
           eyebrow="Chương trình đào tạo chi tiết"
@@ -39,7 +39,7 @@ export function SyllabusExplorer({
         <div
           role="tablist"
           aria-label="Chọn khóa học để xem nội dung chi tiết"
-          className="mx-auto mt-8 grid max-w-3xl grid-cols-3 gap-1.5 rounded-xl border border-slate-200 bg-[#F5F7FC] p-1.5 sm:mt-10 sm:gap-2"
+          className="mx-auto mt-8 grid max-w-3xl grid-cols-3 gap-1.5 rounded-xl border border-white/10 bg-[#09172A] p-1.5 sm:mt-10 sm:gap-2"
         >
           {COURSES.map((course) => {
             const selected = course.id === activeCourse.id;
@@ -54,7 +54,7 @@ export function SyllabusExplorer({
                 className={`flex min-h-11 cursor-pointer flex-col items-center justify-center rounded-lg px-1.5 py-2 text-center transition-all sm:px-4 ${
                   selected
                     ? "bg-[#070E20] text-white shadow-sm ring-1 ring-[#22D3EE]/30"
-                    : "text-slate-700 hover:bg-white hover:text-slate-950"
+                    : "text-slate-200 hover:bg-[#0B1938] hover:text-[#F4FAFF]"
                 }`}
               >
                 <span className="font-display text-[11.5px] font-bold leading-tight min-[375px]:text-xs sm:text-sm">
@@ -86,30 +86,30 @@ export function SyllabusExplorer({
         >
           {/* Left 70%: Unified crisp bordered table/grid */}
           <div className="lg:col-span-8">
-            <div className="mb-4 flex flex-col items-start justify-between gap-2 rounded-xl border border-slate-200 bg-[#F5F7FC] px-4 py-3.5 sm:flex-row sm:items-center sm:px-5">
+            <div className="mb-4 flex flex-col items-start justify-between gap-2 rounded-xl border border-white/10 bg-[#09172A] px-4 py-3.5 sm:flex-row sm:items-center sm:px-5">
               <div>
-                <p className="font-num text-[11px] font-bold uppercase tracking-[0.14em] text-[#0057FF]">
+                <p className="font-num text-[11px] font-bold uppercase tracking-[0.14em] text-[#22D3EE]">
                   {activeCourse.code} — {activeCourse.levelLabel}
                 </p>
-                <h3 className="font-display text-base font-extrabold text-slate-950 sm:text-lg">
+                <h3 className="font-display text-base font-extrabold text-[#F4FAFF] sm:text-lg">
                   {activeCourse.title}
                 </h3>
               </div>
-              <span className="rounded-md bg-white px-3 py-1 text-xs font-semibold text-slate-700 ring-1 ring-slate-200">
+              <span className="rounded-md bg-[#0B1938] px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-slate-200">
                 Mục tiêu: {activeCourse.goal}
               </span>
             </div>
 
             {activeCourse.syllabusType === "weeks" ? (
-              <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-                <div className="grid divide-y divide-slate-200 sm:grid-cols-2 sm:divide-y-0">
+              <div className="overflow-hidden rounded-xl border border-white/10 bg-[#0B1938]">
+                <div className="grid divide-y divide-white/10 sm:grid-cols-2 sm:divide-y-0">
                   {activeCourse.syllabus.map((week, idx) => (
                     <div
                       key={week.index}
                       className={`p-4 sm:p-5 ${
-                        idx % 2 === 0 ? "sm:border-r sm:border-slate-200" : ""
-                      } ${idx < 2 ? "sm:border-b sm:border-slate-200" : ""} ${
-                        week.highlight ? "bg-[#F5F7FC]/60" : "bg-white"
+                        idx % 2 === 0 ? "sm:border-r sm:border-white/10" : ""
+                      } ${idx < 2 ? "sm:border-b sm:border-white/10" : ""} ${
+                        week.highlight ? "bg-[#09172A]/60" : "bg-[#0B1938]"
                       }`}
                     >
                       <div className="flex items-center justify-between gap-2">
@@ -117,22 +117,22 @@ export function SyllabusExplorer({
                           {week.index}
                         </span>
                         {week.highlight && (
-                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#0057FF]">
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#22D3EE]">
                             Trọng tâm
                           </span>
                         )}
                       </div>
-                      <h4 className="mt-3 font-display text-[15px] font-extrabold text-slate-950">
+                      <h4 className="mt-3 font-display text-[15px] font-extrabold text-[#F4FAFF]">
                         {week.title}
                       </h4>
                       <ul className="mt-2.5 space-y-1.5">
                         {week.topics.map((topic) => (
                           <li
                             key={topic}
-                            className="flex items-start gap-2 text-[13px] leading-snug text-slate-600 sm:text-[13.5px]"
+                            className="flex items-start gap-2 text-[13px] leading-snug text-slate-300 sm:text-[13.5px]"
                           >
                             <span
-                              className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0057FF]"
+                              className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#22D3EE]"
                               aria-hidden="true"
                             />
                             <span>{topic}</span>
@@ -145,28 +145,28 @@ export function SyllabusExplorer({
               </div>
             ) : (
               <div>
-                <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-                  <ul className="grid divide-y divide-slate-200/80 sm:grid-cols-2 sm:divide-y-0">
+                <div className="overflow-hidden rounded-xl border border-white/10 bg-[#0B1938]">
+                  <ul className="grid divide-y divide-white/10/80 sm:grid-cols-2 sm:divide-y-0">
                     {activeCourse.syllabus.map((item, idx) => (
                       <li
                         key={item.index}
-                        className={`flex items-center justify-between gap-3 px-4 py-3 sm:border-b sm:border-slate-200/80 ${
+                        className={`flex items-center justify-between gap-3 px-4 py-3 sm:border-b sm:border-white/10 ${
                           idx % 2 === 0 ? "sm:border-r" : ""
-                        } ${item.highlight ? "bg-[#0057FF]/[0.03]" : "bg-white"}`}
+                        } ${item.highlight ? "bg-[#22D3EE]/[0.03]" : "bg-[#0B1938]"}`}
                       >
                         <div className="flex items-start gap-2.5 min-w-0">
                           <span
                             className={`mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full ${
-                              item.highlight ? "bg-[#0057FF]" : "bg-slate-400"
+                              item.highlight ? "bg-[#22D3EE]" : "bg-slate-400"
                             }`}
                             aria-hidden="true"
                           />
-                          <p className="text-[13.5px] font-semibold leading-snug text-slate-900">
+                          <p className="text-[13.5px] font-semibold leading-snug text-slate-100">
                             {item.topics[0]}
                           </p>
                         </div>
                         {item.highlight && (
-                          <span className="shrink-0 rounded bg-[#0057FF]/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#0057FF]">
+                          <span className="shrink-0 rounded bg-[#22D3EE]/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#22D3EE]">
                             Trọng điểm
                           </span>
                         )}
@@ -223,7 +223,7 @@ export function SyllabusExplorer({
               </div>
 
               {activeCourse.graduationProject && (
-                <div className="mt-4 rounded-lg border border-[#22D3EE]/30 bg-white/[0.06] p-3.5">
+                <div className="mt-4 rounded-lg border border-[#22D3EE]/30 bg-[#0B1938]/[0.06] p-3.5">
                   <p className="text-[11px] font-bold uppercase tracking-wider text-[#22D3EE]">
                     Điểm khác biệt khóa Nghề Media
                   </p>

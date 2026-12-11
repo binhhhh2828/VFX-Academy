@@ -3,7 +3,7 @@ import type { ContactInfo } from "@/types/academy";
 export const CONTACT_INFO: ContactInfo = {
   brandName: "VFX ACADEMY",
   companyLegalName: "Công ty TNHH VFXGROUP",
-  taxId: "0110033939",
+  taxId: "0111636305",
   address: "42/111 Nguyễn Xiển, Hà Nội",
   mapsQueryUrl:
     "https://www.google.com/maps/search/?api=1&query=42%2F111+Nguy%E1%BB%85n+Xi%E1%BB%83n%2C+H%C3%A0+N%E1%BB%99i",

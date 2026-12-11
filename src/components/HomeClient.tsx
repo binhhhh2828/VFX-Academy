@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MobileStickyBar } from "@/components/layout/MobileStickyBar";
+import { ScrollToTopButton } from "@/components/ui/ScrollToTopButton";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { PainDiagnosticSection } from "@/components/sections/PainDiagnosticSection";
 import { CourseTiersSection } from "@/components/sections/CourseTiersSection";
@@ -61,6 +62,7 @@ export function HomeClient() {
       </main>
       <Footer />
       <MobileStickyBar defaultCourse="trial" onOpenRegister={handleOpenRegister} />
+      <ScrollToTopButton />
       <RegistrationModal
         open={modalOpen}
         defaultCourse={modalCourse}

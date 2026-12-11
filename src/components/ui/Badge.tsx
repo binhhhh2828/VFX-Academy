@@ -13,11 +13,11 @@ export function Badge({
 }: BadgeProps) {
   const styles = {
     light:
-      "bg-white/90 text-[#0057FF] border border-[#0057FF]/15 shadow-xs",
+      "bg-[#0B1938]/90 text-[#22D3EE] border border-[#22D3EE]/15 shadow-xs",
     dark:
-      "bg-white/10 text-[#06D6F0] border border-white/15 backdrop-blur-md",
+      "bg-[#0B1938]/10 text-[#06D6F0] border border-white/15 backdrop-blur-md",
     accent:
-      "bg-[#0057FF]/10 text-[#0057FF] border border-[#0057FF]/20",
+      "bg-[#22D3EE]/10 text-[#22D3EE] border border-[#22D3EE]/20",
   }[variant];
 
   return (

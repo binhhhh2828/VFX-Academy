@@ -3,7 +3,7 @@ import { TRAINING_STANDARDS } from "@/data/standards";
 
 export function StandardsSection() {
   return (
-    <section id="quy-chuan" className="bg-[#F5F7FC] py-14 sm:py-20 lg:py-24">
+    <section id="quy-chuan" className="bg-[#09172A] py-14 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-5xl px-4 sm:px-8">
         <SectionHeading
           eyebrow="Quy chuẩn tổ chức đào tạo"
@@ -13,8 +13,8 @@ export function StandardsSection() {
         />
 
         {/* Ultra-clean, formal key-value specification table */}
-        <div className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_1px_4px_rgba(15,23,42,0.04)] sm:mt-10">
-          <dl className="divide-y divide-slate-200/90">
+        <div className="mt-8 overflow-hidden rounded-xl border border-white/10 bg-[#0B1938] shadow-[0_1px_4px_rgba(15,23,42,0.04)] sm:mt-10">
+          <dl className="divide-y divide-white/10/90">
             {TRAINING_STANDARDS.map((item, idx) => {
               const isLast = idx === TRAINING_STANDARDS.length - 1;
               return (
@@ -23,7 +23,7 @@ export function StandardsSection() {
                   className={`relative grid grid-cols-1 gap-1 px-4 py-3.5 sm:grid-cols-12 sm:items-center sm:gap-4 sm:px-6 sm:py-4 ${
                     isLast
                       ? "bg-[#070E20] text-white"
-                      : "transition-colors hover:bg-[#F5F7FC]/70"
+                      : "transition-colors hover:bg-[#09172A]/70"
                   }`}
                 >
                   {isLast && (
@@ -43,7 +43,7 @@ export function StandardsSection() {
                     </span>
                     <span
                       className={`text-[11px] font-bold uppercase tracking-[0.14em] ${
-                        isLast ? "text-[#22D3EE]" : "text-[#0057FF]"
+                        isLast ? "text-[#22D3EE]" : "text-[#22D3EE]"
                       }`}
                     >
                       {item.label}
@@ -53,7 +53,7 @@ export function StandardsSection() {
                   <dd className="sm:col-span-8 sm:flex sm:items-baseline sm:justify-between sm:gap-4">
                     <span
                       className={`block font-display text-[15px] font-bold tracking-tight sm:text-base ${
-                        isLast ? "text-white" : "text-slate-950"
+                        isLast ? "text-white" : "text-[#F4FAFF]"
                       }`}
                     >
                       {item.value}

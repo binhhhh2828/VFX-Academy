@@ -7,52 +7,27 @@ interface BrandLogoProps {
 }
 
 /**
- * Tự động chọn đúng tài nguyên logo theo nền:
- * - variant="light" (nền sáng): dùng `vfxgroup-academy-transparent.png`
- * - variant="dark" (nền tối): dùng biểu tượng `vfxgroup-mark.jpg` bo tròn + text lockup đồng bộ font geometric
+ * VFX Academy is a project within VFX Group. Keep the compact brand lockup
+ * consistent across light and dark page regions.
  */
 export function BrandLogo({ variant = "light", className = "" }: BrandLogoProps) {
-  if (variant === "light") {
-    return (
-      <Link
-        href="/"
-        className={`inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0057FF] rounded-lg ${className}`}
-        aria-label="VFXGROUP ACADEMY — Trang chủ"
-      >
-        <Image
-          src="/brand/vfxgroup-academy-transparent.png"
-          alt="VFXGROUP ACADEMY"
-          width={210}
-          height={52}
-          priority
-          className="h-8 sm:h-10 w-auto object-contain"
-        />
-      </Link>
-    );
-  }
+  const logoSize = variant === "light" ? 194 : 160;
 
   return (
     <Link
       href="/"
-      className={`inline-flex items-center gap-2.5 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#22D3EE] rounded-lg shrink-0 ${className}`}
-      aria-label="VFXGROUP ACADEMY — Trang chủ"
+      className={`inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#22D3EE] rounded-lg shrink-0 ${className}`}
+      aria-label="VFX Academy — Dự án thuộc VFX Group — Trang chủ"
     >
-      <span className="relative h-8 w-8 sm:h-10 sm:w-10 overflow-hidden rounded-full ring-1 ring-white/20 shadow-md shrink-0">
+      <span className={variant === "light" ? "relative block h-20 w-[120px] shrink-0 overflow-hidden sm:h-16 sm:w-16" : "block h-36 w-36 shrink-0 sm:h-40 sm:w-40"}>
         <Image
-          src="/brand/vfxgroup-mark.jpg"
-          alt="Biểu tượng VFXGROUP"
-          fill
-          sizes="(max-width: 640px) 32px, 40px"
-          className="object-cover"
+          src="/images/logo.png"
+          alt="VFX Academy"
+          width={logoSize}
+          height={variant === "light" ? 167 : logoSize}
+          priority={variant === "light"}
+          className={variant === "light" ? "absolute left-[-35px] top-[-28px] h-[167px] w-[194px] max-w-none object-fill sm:static sm:h-16 sm:w-16 sm:max-w-full sm:object-contain" : "h-36 w-36 object-contain sm:h-40 sm:w-40"}
         />
-      </span>
-      <span className="flex flex-col leading-none">
-        <span className="font-display text-[15px] sm:text-lg font-extrabold tracking-[-0.01em] text-white">
-          VFXGROUP
-        </span>
-        <span className="font-sans text-[9.5px] sm:text-[10.5px] font-extrabold tracking-[0.28em] text-[#22D3EE] mt-0.5">
-          ACADEMY
-        </span>
       </span>
     </Link>
   );

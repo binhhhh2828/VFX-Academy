@@ -62,7 +62,7 @@ export function PainDiagnosticSection({
   const count = checkedIds.length;
 
   return (
-    <section id="van-de" className="bg-white py-14 sm:py-20 lg:py-24 border-b border-slate-200/80">
+    <section id="van-de" className="bg-[#0B1938] py-14 sm:py-20 lg:py-24 border-b border-white/10">
       <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
@@ -74,12 +74,12 @@ export function PainDiagnosticSection({
           />
 
           {/* Live Diagnostic Counter Pill (inspired by nhansuaiagent.com/hoc) */}
-          <div className="flex items-center justify-between gap-4 rounded-xl border border-slate-200 bg-[#F7F8FA] px-4 py-3 lg:min-w-[290px]">
+          <div className="flex items-center justify-between gap-4 rounded-xl border border-white/10 bg-[#071426] px-4 py-3 lg:min-w-[290px]">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
                 Mức độ phù hợp
               </p>
-              <p className="mt-0.5 text-xs font-semibold text-[#0B1938]">
+              <p className="mt-0.5 text-xs font-semibold text-[#EAF7FF]">
                 {count === 0
                   ? "Chạm chọn tình huống bên dưới"
                   : `Bạn đang gặp ${count}/6 vấn đề`}
@@ -104,27 +104,27 @@ export function PainDiagnosticSection({
                 onClick={() => toggleItem(item.id)}
                 className={`group flex cursor-pointer flex-col justify-between rounded-xl border p-4 text-left transition-all sm:p-5 ${
                   checked
-                    ? "border-[#0057FF] bg-[#F7F9FF] shadow-[0_6px_20px_rgba(0,87,255,0.08)]"
-                    : "border-slate-200 bg-white hover:border-slate-300"
+                    ? "border-[#22D3EE] bg-[#0B1938] shadow-[0_6px_20px_rgba(0,87,255,0.08)]"
+                    : "border-white/10 bg-[#0B1938] hover:border-white/20"
                 }`}
               >
                 <div>
                   <div className="flex items-start justify-between gap-3">
-                    <h3 className="font-display text-[15px] font-extrabold leading-snug text-[#0B1938]">
+                    <h3 className="font-display text-[15px] font-extrabold leading-snug text-[#EAF7FF]">
                       {item.title}
                     </h3>
                     <span
                       className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-colors ${
                         checked
-                          ? "border-[#0057FF] bg-[#0057FF] text-white"
-                          : "border-slate-300 bg-white text-transparent"
+                          ? "border-[#22D3EE] bg-[#22D3EE] text-[#04111F]"
+                          : "border-white/20 bg-[#0B1938] text-transparent"
                       }`}
                       aria-hidden="true"
                     >
                       <Check className="h-3.5 w-3.5 stroke-[3]" />
                     </span>
                   </div>
-                  <p className="mt-2 text-[13px] leading-relaxed text-slate-600">
+                  <p className="mt-2 text-[13px] leading-relaxed text-slate-300">
                     {item.symptom}
                   </p>
                 </div>
@@ -133,15 +133,15 @@ export function PainDiagnosticSection({
                 <div
                   className={`mt-3.5 rounded-lg border px-3 py-2.5 text-xs leading-relaxed transition-all ${
                     checked
-                      ? "border-[#0F766E]/25 bg-[#0F766E]/[0.06] text-[#0F766E]"
-                      : "border-slate-100 bg-slate-50 text-slate-500"
+                      ? "border-[#22D3EE]/25 bg-[#22D3EE]/[0.06] text-[#22D3EE]"
+                      : "border-white/10 bg-[#0A1729] text-slate-500"
                   }`}
                 >
                   <span className="block text-[10px] font-bold uppercase tracking-wider">
                     {checked ? "Tại VFX ACADEMY:" : "Chạm để xem giải pháp"}
                   </span>
                   {checked && (
-                    <span className="mt-0.5 block font-medium text-slate-800">
+                    <span className="mt-0.5 block font-medium text-slate-200">
                       {item.solution}
                     </span>
                   )}
@@ -152,9 +152,9 @@ export function PainDiagnosticSection({
         </div>
 
         {/* Bottom Diagnostic Bridge CTA */}
-        <div className="mt-7 flex flex-col items-start justify-between gap-3 rounded-xl border border-slate-200 bg-[#F7F8FA] p-4 sm:flex-row sm:items-center sm:px-6">
-          <p className="text-sm font-medium text-slate-700">
-            <strong className="font-bold text-[#0B1938]">
+        <div className="mt-7 flex flex-col items-start justify-between gap-3 rounded-xl border border-white/10 bg-[#071426] p-4 sm:flex-row sm:items-center sm:px-6">
+          <p className="text-sm font-medium text-slate-200">
+            <strong className="font-bold text-[#EAF7FF]">
               Vấn đề không nằm ở việc bạn thiếu năng khiếu.
             </strong>{" "}
             Chỉ cần đúng lộ trình thực hành 8 buổi có người kèm sát trên thiết bị thật.
@@ -162,7 +162,7 @@ export function PainDiagnosticSection({
           <button
             type="button"
             onClick={() => onOpenRegister("trial")}
-            className="inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-lg bg-[#0B1938] px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-[#0057FF]"
+            className="inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-lg bg-[#0B1938] px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-[#22D3EE] hover:text-[#04111F]"
           >
             <span>Đăng ký học thử miễn phí</span>
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

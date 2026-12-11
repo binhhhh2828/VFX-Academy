@@ -45,8 +45,8 @@ export const metadata: Metadata = {
     "ứng dụng AI trong sản xuất video",
   ],
   icons: {
-    icon: "/brand/vfxgroup-mark.jpg",
-    apple: "/brand/vfxgroup-mark.jpg",
+    icon: "/images/favicon-circle.png",
+    apple: "/images/favicon-circle.png",
   },
   openGraph: {
     title: "VFX ACADEMY — Hệ thống Đào tạo Nghề Media 3 Cấp độ",
@@ -56,10 +56,10 @@ export const metadata: Metadata = {
     locale: "vi_VN",
     images: [
       {
-        url: "/brand/vfxgroup-mark.jpg",
-        width: 1024,
-        height: 1024,
-        alt: "VFX ACADEMY — Công ty TNHH VFXGROUP",
+        url: "/images/logo.png",
+        width: 2048,
+        height: 2048,
+        alt: "VFX ACADEMY",
       },
     ],
   },
@@ -75,7 +75,7 @@ export default function RootLayout({
       lang="vi"
       className={`${beVietnamPro.variable} ${plusJakartaSans.variable} ${spaceGrotesk.variable}`}
     >
-      <body className="min-h-screen bg-white text-slate-900 antialiased selection:bg-[#0057FF]/15 selection:text-[#0057FF]">
+      <body className="min-h-screen bg-[#0B1938] text-slate-100 antialiased selection:bg-[#22D3EE]/15 selection:text-[#22D3EE]">
         {children}
       </body>
     </html>

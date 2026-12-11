@@ -28,7 +28,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${course.code} – ${course.levelLabel}: ${course.title} | VFX ACADEMY`,
       description: `${course.priceFormatted} · ${course.duration}. ${course.goal}`,
-      images: ["/brand/vfxgroup-mark.jpg"],
+      images: ["/images/logo.png"],
     },
   };
 }

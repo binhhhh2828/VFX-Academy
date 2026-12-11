@@ -46,12 +46,12 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         scrolled || mobileOpen
-          ? "bg-white/95 backdrop-blur-xl border-b border-slate-200/90 shadow-[0_4px_20px_rgba(11,25,56,0.06)]"
-          : "bg-[#F7F8FA]/85 backdrop-blur-md border-b border-slate-200/60"
+          ? "bg-[#06101F]/95 backdrop-blur-xl border-b border-white/10 shadow-[0_4px_20px_rgba(11,25,56,0.06)]"
+          : "bg-[#071426]/85 backdrop-blur-md border-b border-white/10"
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-8">
-        <div className="flex h-14 items-center justify-between gap-2 sm:h-[68px]">
+        <div className="flex h-20 items-center justify-between gap-2 sm:h-[68px]">
           <BrandLogo variant="light" />
 
           <nav aria-label="Điều hướng chính" className="hidden lg:flex items-center gap-7">
@@ -59,7 +59,7 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-[13.5px] font-semibold text-slate-700 transition-colors hover:text-[#0057FF] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0057FF] rounded"
+                className="text-[13.5px] font-semibold text-slate-200 transition-colors hover:text-[#22D3EE] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#22D3EE] rounded"
               >
                 {item.label}
               </Link>
@@ -69,15 +69,15 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
           <div className="hidden lg:flex items-center gap-3">
             <a
               href={CONTACT_INFO.hotlineHref}
-              className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-[#0057FF]"
+              className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] font-semibold text-slate-200 transition-colors hover:bg-[#10213A] hover:text-[#22D3EE]"
             >
-              <Phone className="h-3.5 w-3.5 text-[#0057FF]" aria-hidden="true" />
+              <Phone className="h-3.5 w-3.5 text-[#22D3EE]" aria-hidden="true" />
               <span className="font-num">{CONTACT_INFO.hotlineDisplay}</span>
             </a>
             <button
               type="button"
               onClick={handleRegisterClick}
-              className="inline-flex cursor-pointer items-center justify-center rounded-lg bg-[#0057FF] px-4 py-2.5 text-[13.5px] font-bold text-white shadow-[0_4px_14px_rgba(0,87,255,0.24)] transition-all hover:bg-[#0046D5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0057FF]"
+              className="inline-flex cursor-pointer items-center justify-center rounded-lg bg-[#22D3EE] px-4 py-2.5 text-[13.5px] font-bold text-[#04111F] shadow-[0_4px_14px_rgba(0,87,255,0.24)] transition-all hover:bg-[#0891B2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#22D3EE]"
             >
               Học thử miễn phí
             </button>
@@ -88,7 +88,7 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
             <button
               type="button"
               onClick={handleRegisterClick}
-              className="inline-flex h-9 cursor-pointer items-center justify-center whitespace-nowrap rounded-lg bg-[#0057FF] px-3 text-xs font-bold text-white shadow-xs"
+              className="inline-flex h-9 cursor-pointer items-center justify-center whitespace-nowrap rounded-lg bg-[#22D3EE] px-3 text-xs font-bold text-[#04111F] shadow-xs"
             >
               Học thử
             </button>
@@ -98,7 +98,7 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav-panel"
               aria-label={mobileOpen ? "Đóng menu" : "Mở menu điều hướng"}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-800 transition-colors hover:bg-slate-50"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-[#0B1938] text-slate-200 transition-colors hover:bg-[#0A1729]"
             >
               {mobileOpen ? <X className="h-4.5 w-4.5" /> : <Menu className="h-4.5 w-4.5" />}
             </button>
@@ -108,7 +108,7 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
         {mobileOpen && (
           <div
             id="mobile-nav-panel"
-            className="mb-3 rounded-xl border border-slate-200 bg-white p-3 shadow-xl lg:hidden"
+            className="mb-3 rounded-xl border border-white/10 bg-[#0B1938] p-3 shadow-xl lg:hidden"
           >
             <nav aria-label="Điều hướng di động" className="flex flex-col gap-0.5">
               {NAV_LINKS.map((item) => (
@@ -116,25 +116,25 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100 hover:text-[#0057FF]"
+                  className="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-200 transition-colors hover:bg-[#10213A] hover:text-[#22D3EE]"
                 >
                   {item.label}
                 </Link>
               ))}
             </nav>
 
-            <div className="mt-3 flex flex-col gap-2 border-t border-slate-100 pt-3">
+            <div className="mt-3 flex flex-col gap-2 border-t border-white/10 pt-3">
               <a
                 href={CONTACT_INFO.hotlineHref}
-                className="inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-800"
+                className="inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-white/10 bg-[#0A1729] px-4 py-2 text-sm font-semibold text-slate-200"
               >
-                <Phone className="h-4 w-4 text-[#0057FF]" aria-hidden="true" />
+                <Phone className="h-4 w-4 text-[#22D3EE]" aria-hidden="true" />
                 <span>Hotline: {CONTACT_INFO.hotlineDisplay}</span>
               </a>
               <button
                 type="button"
                 onClick={handleRegisterClick}
-                className="inline-flex min-h-10 cursor-pointer items-center justify-center rounded-lg bg-[#0057FF] px-5 py-2.5 text-sm font-bold text-white"
+                className="inline-flex min-h-10 cursor-pointer items-center justify-center rounded-lg bg-[#22D3EE] px-5 py-2.5 text-sm font-bold text-[#04111F]"
               >
                 Đăng ký học thử miễn phí
               </button>
@@ -144,9 +144,9 @@ export function Navbar({ onOpenRegister }: NavbarProps) {
       </div>
 
       {/* Hairline reading progress bar */}
-      <div className="h-[2px] w-full bg-slate-200/70" aria-hidden="true">
+      <div className="h-[2px] w-full bg-[#19304D]/70" aria-hidden="true">
         <div
-          className="h-full bg-[#0057FF] transition-[width] duration-150 ease-out"
+          className="h-full bg-[#22D3EE] transition-[width] duration-150 ease-out"
           style={{ width: `${readProgress}%` }}
         />
       </div>

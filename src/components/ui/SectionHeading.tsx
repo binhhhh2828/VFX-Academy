@@ -30,7 +30,7 @@ export function SectionHeading({
     >
       <span
         className={`text-[11px] font-bold uppercase tracking-[0.18em] ${
-          isDark ? "text-[#22D3EE]" : "text-[#0057FF]"
+          isDark ? "text-[#22D3EE]" : "text-[#22D3EE]"
         }`}
       >
         {eyebrow}
@@ -38,7 +38,7 @@ export function SectionHeading({
 
       <h2
         className={`mt-2.5 text-2xl sm:text-3xl lg:text-[40px] font-extrabold tracking-[-0.025em] leading-[1.2] ${
-          isDark ? "text-white" : "text-slate-950"
+          isDark ? "text-white" : "text-[#F4FAFF]"
         }`}
       >
         {title}{" "}
@@ -58,7 +58,7 @@ export function SectionHeading({
         className={`mt-3 h-[2px] w-10 rounded-full ${
           isDark
             ? "bg-gradient-to-r from-[#22D3EE] to-[#8B5CF6]"
-            : "bg-gradient-to-r from-[#0057FF] to-[#7C3AED]"
+            : "bg-gradient-to-r from-[#22D3EE] to-[#7C3AED]"
         }`}
         aria-hidden="true"
       />
@@ -66,7 +66,7 @@ export function SectionHeading({
       {description && (
         <p
           className={`mt-3 text-sm sm:text-[16px] leading-relaxed ${
-            isDark ? "text-slate-300" : "text-slate-600"
+            isDark ? "text-slate-300" : "text-slate-300"
           }`}
         >
           {description}

@@ -17,10 +17,10 @@ export function MentorSection({ onOpenRegister }: MentorSectionProps) {
   return (
     <section
       id="mentor"
-      className="bg-[#F7F8FA] py-14 sm:py-20 lg:py-24 border-t border-slate-200/80"
+      className="bg-[#071426] py-14 sm:py-20 lg:py-24 border-t border-white/10"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-8">
-        <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_6px_28px_rgba(11,25,56,0.06)]">
+        <div className="overflow-hidden rounded-xl border border-white/10 bg-[#0B1938] shadow-[0_6px_28px_rgba(11,25,56,0.06)]">
           <div className="grid items-stretch lg:grid-cols-12">
             {/* Mentor Portrait */}
             <div className="relative bg-[#1A1C20] lg:col-span-5">
@@ -45,14 +45,14 @@ export function MentorSection({ onOpenRegister }: MentorSectionProps) {
                 description="Founder & Giám đốc Công ty TNHH VFXGROUP · Xây dựng hệ thống đào tạo nghề Media thực chiến."
               />
 
-              <ul className="mt-5 space-y-2.5 border-t border-slate-200 pt-5">
+              <ul className="mt-5 space-y-2.5 border-t border-white/10 pt-5">
                 {MENTOR_HIGHLIGHTS.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-2.5 text-[13.5px] leading-relaxed text-slate-700 sm:text-sm"
+                    className="flex items-start gap-2.5 text-[13.5px] leading-relaxed text-slate-200 sm:text-sm"
                   >
                     <Check
-                      className="mt-0.5 h-4 w-4 shrink-0 text-[#0057FF]"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[#22D3EE]"
                       aria-hidden="true"
                     />
                     <span>{item}</span>
@@ -60,7 +60,7 @@ export function MentorSection({ onOpenRegister }: MentorSectionProps) {
                 ))}
               </ul>
 
-              <blockquote className="mt-5 border-l-2 border-[#0057FF] bg-[#F7F8FA] px-4 py-3 text-[13.5px] font-medium italic text-[#0B1938]">
+              <blockquote className="mt-5 border-l-2 border-[#22D3EE] bg-[#071426] px-4 py-3 text-[13.5px] font-medium italic text-[#EAF7FF]">
                 &ldquo;Mục tiêu của VFX ACADEMY rất rõ ràng: học viên bước ra phải tự cầm máy quay được, dựng được và biết cách tạo ra thu nhập từ nghề Media.&rdquo;
               </blockquote>
 
@@ -68,7 +68,7 @@ export function MentorSection({ onOpenRegister }: MentorSectionProps) {
                 <button
                   type="button"
                   onClick={() => onOpenRegister("trial")}
-                  className="inline-flex min-h-11 w-full sm:w-auto cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#0B1938] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0057FF]"
+                  className="inline-flex min-h-11 w-full sm:w-auto cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#0B1938] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#22D3EE] hover:text-[#04111F]"
                 >
                   <span>Đăng ký trải nghiệm & gặp đội ngũ giảng viên</span>
                   <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

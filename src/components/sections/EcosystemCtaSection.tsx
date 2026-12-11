@@ -11,7 +11,7 @@ interface EcosystemCtaSectionProps {
 
 export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps) {
   return (
-    <section id="he-sinh-thai" className="relative bg-[#F5F7FC] pb-14 sm:pb-20">
+    <section id="he-sinh-thai" className="relative bg-[#09172A] pb-14 sm:pb-20">
       {/* Full-bleed Dark Cinematic Banner */}
       <div className="relative overflow-hidden bg-[#040814] pt-14 pb-24 sm:pt-20 sm:pb-36">
         <Image
@@ -61,7 +61,7 @@ export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps
                 href={CONTACT_INFO.zaloHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 w-full min-[420px]:w-auto items-center justify-center gap-2 rounded-lg border border-white/20 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/20"
+                className="inline-flex min-h-11 w-full min-[420px]:w-auto items-center justify-center gap-2 rounded-lg border border-white/20 bg-[#0B1938]/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:bg-[#0B1938]/20"
               >
                 <span>Nhắn Zalo tư vấn</span>
                 <ArrowUpRight className="h-4 w-4 text-[#22D3EE]" aria-hidden="true" />
@@ -78,39 +78,39 @@ export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps
       >
         <div className="grid gap-4 md:grid-cols-2 sm:gap-6">
           {/* Card 1: Cơ sở & Liên hệ */}
-          <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-[0_2px_6px_rgba(15,23,42,0.05),0_16px_40px_rgba(4,8,20,0.1)] sm:p-6">
-            <div className="border-b border-slate-200/80 pb-3.5">
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#0057FF]">
+          <div className="rounded-xl border border-white/10 bg-[#0B1938] p-5 shadow-[0_2px_6px_rgba(15,23,42,0.05),0_16px_40px_rgba(4,8,20,0.1)] sm:p-6">
+            <div className="border-b border-white/10 pb-3.5">
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#22D3EE]">
                 {CONTACT_INFO.companyLegalName}
               </p>
-              <h3 className="mt-1 font-display text-lg font-extrabold text-slate-950">
+              <h3 className="mt-1 font-display text-lg font-extrabold text-[#F4FAFF]">
                 Cơ sở Đào tạo & Liên hệ
               </h3>
             </div>
 
-            <ul className="mt-4 space-y-3 text-sm text-slate-700">
+            <ul className="mt-4 space-y-3 text-sm text-slate-200">
               <li className="flex items-start gap-2.5">
                 <MapPin
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#0057FF]"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#22D3EE]"
                   aria-hidden="true"
                 />
                 <a
                   href={CONTACT_INFO.mapsQueryUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium hover:text-[#0057FF]"
+                  className="font-medium hover:text-[#22D3EE]"
                 >
                   {CONTACT_INFO.address}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone
-                  className="h-4 w-4 shrink-0 text-[#0057FF]"
+                  className="h-4 w-4 shrink-0 text-[#22D3EE]"
                   aria-hidden="true"
                 />
                 <a
                   href={CONTACT_INFO.hotlineHref}
-                  className="font-num font-bold text-slate-950 hover:text-[#0057FF]"
+                  className="font-num font-bold text-[#F4FAFF] hover:text-[#22D3EE]"
                 >
                   Hotline / Zalo: {CONTACT_INFO.hotlineDisplay}
                 </a>
@@ -120,7 +120,7 @@ export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps
             <div className="mt-5 grid grid-cols-2 gap-2.5">
               <a
                 href={CONTACT_INFO.hotlineHref}
-                className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg bg-[#070E20] px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-[#0057FF]"
+                className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg bg-[#070E20] px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-[#22D3EE] hover:text-[#04111F]"
               >
                 <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Gọi ngay</span>
@@ -129,7 +129,7 @@ export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps
                 href={CONTACT_INFO.mapsQueryUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-10 items-center justify-center gap-1 rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+                className="inline-flex min-h-10 items-center justify-center gap-1 rounded-lg border border-white/10 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-[#0A1729]"
               >
                 <span>Xem bản đồ</span>
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -138,12 +138,12 @@ export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps
           </div>
 
           {/* Card 2: Lịch học & Đăng ký */}
-          <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-[0_2px_6px_rgba(15,23,42,0.05),0_16px_40px_rgba(4,8,20,0.1)] sm:p-6">
-            <div className="border-b border-slate-200/80 pb-3.5">
+          <div className="rounded-xl border border-white/10 bg-[#0B1938] p-5 shadow-[0_2px_6px_rgba(15,23,42,0.05),0_16px_40px_rgba(4,8,20,0.1)] sm:p-6">
+            <div className="border-b border-white/10 pb-3.5">
               <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#7C3AED]">
                 Sĩ số giới hạn 5–8 học viên / lớp
               </p>
-              <h3 className="mt-1 font-display text-lg font-extrabold text-slate-950">
+              <h3 className="mt-1 font-display text-lg font-extrabold text-[#F4FAFF]">
                 Lịch học & Giữ chỗ
               </h3>
             </div>
@@ -151,17 +151,17 @@ export function EcosystemCtaSection({ onOpenRegister }: EcosystemCtaSectionProps
             <dl className="mt-4 divide-y divide-slate-100 text-[13.5px]">
               <div className="flex items-center justify-between py-2 first:pt-0">
                 <dt className="text-slate-500">Ngày học</dt>
-                <dd className="font-semibold text-slate-950">
+                <dd className="font-semibold text-[#F4FAFF]">
                   {CONTACT_INFO.scheduleSummary}
                 </dd>
               </div>
               <div className="flex items-center justify-between py-2">
                 <dt className="text-slate-500">Ca học</dt>
-                <dd className="font-semibold text-slate-950">Sáng hoặc Chiều</dd>
+                <dd className="font-semibold text-[#F4FAFF]">Sáng hoặc Chiều</dd>
               </div>
               <div className="flex items-center justify-between py-2 last:pb-0">
                 <dt className="text-slate-500">Hình thức</dt>
-                <dd className="font-semibold text-[#0057FF]">
+                <dd className="font-semibold text-[#22D3EE]">
                   Trực tiếp tại Trung tâm VFXGROUP
                 </dd>
               </div>

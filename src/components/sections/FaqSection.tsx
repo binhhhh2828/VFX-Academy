@@ -31,7 +31,7 @@ const FAQ_ITEMS = [
 
 export function FaqSection() {
   return (
-    <section id="faq" className="bg-white py-14 sm:py-20 lg:py-24 border-t border-slate-200/80">
+    <section id="faq" className="bg-[#0B1938] py-14 sm:py-20 lg:py-24 border-t border-white/10">
       <div className="mx-auto max-w-4xl px-4 sm:px-8">
         <SectionHeading
           eyebrow="Giải đáp thắc mắc"
@@ -40,17 +40,17 @@ export function FaqSection() {
           description="Những điều học viên thường hỏi trước khi đăng ký học thử hoặc ghi danh."
         />
 
-        <div className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-white divide-y divide-slate-200 sm:mt-10">
+        <div className="mt-8 overflow-hidden rounded-xl border border-white/10 bg-[#0B1938] divide-y divide-white/10 sm:mt-10">
           {FAQ_ITEMS.map((item) => (
             <details key={item.q} className="group">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-left font-display text-[14.5px] font-bold text-[#0B1938] transition-colors hover:bg-[#F7F8FA] sm:px-6 sm:text-[15.5px]">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-left font-display text-[14.5px] font-bold text-[#EAF7FF] transition-colors hover:bg-[#071426] sm:px-6 sm:text-[15.5px]">
                 <span>{item.q}</span>
                 <ChevronDown
-                  className="h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 group-open:rotate-180 group-open:text-[#0057FF]"
+                  className="h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 group-open:rotate-180 group-open:text-[#22D3EE]"
                   aria-hidden="true"
                 />
               </summary>
-              <div className="px-4 pb-4 text-[13.5px] leading-relaxed text-slate-600 sm:px-6 sm:pb-5 sm:text-sm">
+              <div className="px-4 pb-4 text-[13.5px] leading-relaxed text-slate-300 sm:px-6 sm:pb-5 sm:text-sm">
                 {item.a}
               </div>
             </details>
@@ -61,7 +61,7 @@ export function FaqSection() {
           Cần giải đáp nhanh hơn? Gọi trực tiếp Hotline{" "}
           <a
             href={CONTACT_INFO.hotlineHref}
-            className="font-num font-bold text-[#0057FF] hover:underline"
+            className="font-num font-bold text-[#22D3EE] hover:underline"
           >
             {CONTACT_INFO.hotlineDisplay}
           </a>{" "}
@@ -70,7 +70,7 @@ export function FaqSection() {
             href={CONTACT_INFO.zaloHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-bold text-[#0057FF] hover:underline"
+            className="font-bold text-[#22D3EE] hover:underline"
           >
             Zalo VFX ACADEMY
           </a>

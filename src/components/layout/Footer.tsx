@@ -9,7 +9,7 @@ export function Footer() {
           <div>
             <BrandLogo variant="dark" />
             <p className="mt-3 text-xs leading-relaxed text-slate-400">
-              Hệ thống đào tạo nghề Media thực chiến thuộc {CONTACT_INFO.companyLegalName}.
+              VFX Academy là một dự án thuộc VFX Group, phát triển bởi {CONTACT_INFO.companyLegalName}.
             </p>
           </div>
 
